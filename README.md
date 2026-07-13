@@ -1,5 +1,9 @@
 # upsertR
 
+> [!NOTE]
+> **A Python successor with multi-database support is now available: [`upsertdb`](https://github.com/HenrikVarmer/upsertdb)** (SQLite, PostgreSQL, MySQL, SQL Server). This repository is the original SQL-Server-only R implementation.
+
+
 <!-- badges: start -->
 [![R-CMD-check](https://github.com/HenrikVarmer/upsertR/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/HenrikVarmer/upsertR/actions/workflows/R-CMD-check.yaml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE.md)

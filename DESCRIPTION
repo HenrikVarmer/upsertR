@@ -3,7 +3,7 @@ Title: Upsert R Data Frames into SQL Server Tables
 Version: 0.1.0
 Authors@R:
     person("Henrik", "Varmer", role = c("aut", "cre"),
-           email = "henrik.varmer@example.com")
+           email = "henrik@varmer.dk")
 Description: A small wrapper that "upserts" an R data frame into a target
     SQL Server table using a T-SQL MERGE statement. The data frame is written
     to a staging table, the target table's keys and columns are introspected
